@@ -11,6 +11,7 @@ identifie le type d'attaque.
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.2+-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.20+-FF4B4B?logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ---
 
@@ -203,4 +204,6 @@ données normalisées. L'application a besoin des modèles `.pkl` produits par l
 - Projet original : [Saad-Sadki/ddos_ai_classification](https://github.com/Saad-Sadki/ddos_ai_classification)
 - Dataset : [CIC-DDoS2019](https://www.unb.ca/cic/datasets/ddos-2019.html), Canadian Institute for Cybersecurity (UNB)
 
-Projet à but éducatif.
+## Licence
+
+Distribué sous licence MIT. Voir [`LICENSE`](LICENSE).
